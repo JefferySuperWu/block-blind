@@ -1,0 +1,11 @@
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>FangXia</string>
+<key>CFBundleIdentifier</key><string>local.jeffery.fangxia</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleName</key><string>防瞎</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>LSUIElement</key><true/>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>0.2.1</string>
+<key>LSMinimumSystemVersion</key><string>14.3</string>
+</dict></plist>
