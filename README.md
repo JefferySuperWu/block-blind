@@ -2,7 +2,7 @@
 
 ## 下载 · 0.2.1 测试版
 
-[查看 v0.2.1 发布说明](https://github.com/JefferySuperWu/block-blind/releases/tag/v0.2.1) · 请使用有本仓库访问权限的 GitHub 账号下载。
+[查看 v0.2.1 发布说明](https://github.com/JefferySuperWu/block-blind/releases/tag/v0.2.1) · 无需登录即可下载。
 
 | 平台 | 下载 | 安装与验证 |
 |---|---|---|
